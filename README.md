@@ -58,5 +58,5 @@ GitHub...... github.com/goharkar21
 ## 🌐 Connect with Me
 
 - GitHub: https://github.com/goharkar21
-- LinkedIn: Add your LinkedIn profile
-- Email: your-email@example.com
+- LinkedIn: https://www.linkedin.com/in/krutika-goharkar-8b9012326?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: your-goharkarkrutika21@gmail.com
