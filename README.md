@@ -1,16 +1,62 @@
-## Hi there 👋
+```text
+        /\
+       /  \
+      /----\
+     | o  o |
+     |  --  |
+     | \__/ |
+      \____/
 
-<!--
-**goharkar21/goharkar21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+OS.......... Windows 11
+Kernel...... MirAI B.Tech Student
+Host........ NIT Silchar
+User........ Krutika Goharkar
+Branch...... Electronics & Instrumentation Engineering
 
-Here are some ideas to get you started:
+Languages... Python
+............ C++
+............ JavaScript
+............ HTML
+............ CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frameworks.. Streamlit
+............ Git
+............ GitHub
+
+Learning.... AI
+............ Machine Learning
+............ Data Structures
+............ Web Development
+
+Projects.... Spam Email Detection
+............ AI Image Studio
+............ Visual Novel Engine
+
+Hobbies..... Coding
+............ Reading
+............ Robotics
+............ Music
+
+Status...... Building Every Day 🚀
+
+GitHub...... github.com/goharkar21
+
+
+
+
+```
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=goharkar21&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=goharkar21&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=goharkar21&theme=tokyonight)
+## 👀 Visitors
+
+![](https://komarev.com/ghpvc/?username=goharkar21&color=blueviolet)
+## 🌐 Connect with Me
+
+- GitHub: https://github.com/goharkar21
+- LinkedIn: Add your LinkedIn profile
+- Email: your-email@example.com
